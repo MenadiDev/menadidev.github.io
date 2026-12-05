@@ -363,7 +363,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <div class="glance rv" aria-label="At a glance">
       <div style="--gc:#1e6a4f"><span class="badge">4</span><p><b>Languages</b><span>English, Sinhala, some Korean and German</span></p></div>
       <div style="--gc:#1f3a6b"><span class="badge">C2</span><p><b>English</b><span>Proficient, EF SET certified</span></p></div>
-      <div style="--gc:#946210"><span class="badge">12</span><p><b>Projects</b><span>From ML research and analytics to shipped apps, team lead on five</span></p></div>
+      <div style="--gc:#946210"><span class="badge">10</span><p><b>Projects</b><span>From ML research and analytics to shipped apps, team lead on five</span></p></div>
     </div>
   </div>
 </section>
@@ -487,20 +487,6 @@ const P=[
  role:'Solo project. I built the RAG pipeline and designed the pastel chat UI in Streamlit.',
  tags:['LangChain','ChromaDB','Ollama','Llama 3.2','Streamlit','Python','UI design'],side:'flow',flow:['Upload PDFs','Chunk and embed','Search ChromaDB','Answer with sources'],
  imgs:[['rag-answer','Answering, and refusing when the answer is missing',1300,616],['rag-upload','Uploading and processing a handbook',1300,613],['rag-sinhala','Sinhala question with hybrid retrieval',1300,778]]},
-{id:'PUSL3205_P1_Portfolio',icon:'layers',cat:'data',tint:'#e9ecd6',acc:'#56611f',name:'LLM and generative AI labs',kind:'Machine learning · LLMs',
- what:'A portfolio of six hands-on labs covering how modern AI is built, from classic sentiment analysis to fine-tuning a language model and building an AI agent that uses tools and remembers you.',
- pts:['Fine-tuned Qwen2.5 with QLoRA on a custom shop dataset, training just 1.75% of its parameters in about 30 seconds','Built an AI agent with six tools, long-term memory in SQLite, RAG search and Google Calendar, plus a no-code n8n version','Compared original and fine-tuned models honestly, including where the fine-tuned model invented answers','Also includes sentiment analysis with scikit-learn, the Tiny Transformer and the RAG assistant'],
- role:'Solo coursework portfolio for the PUSL3205 module, with one group product concept (Sipwise) in Lab 2.',
- tags:['PyTorch','Hugging Face','PEFT','QLoRA','LangChain','Ollama','n8n','scikit-learn'],side:'nums',
- nums:[['6','labs'],['1.75%','of parameters trained'],['3.91→0.30','training loss'],['6','agent tools']],note:'Tiny Transformer and the RAG assistant also have their own folders.',
- imgs:[['llm-agent','Agent with memory, RAG and calendar',1300,684],['llm-n8n','No-code agent workflow in n8n',1300,730],['llm-lora-loss','QLoRA training loss',567,455],['llm-sipwise','Sipwise: group LLM product concept',1300,731]]},
-{id:'PUSL3123_Group_18',icon:'image',cat:'data',tint:'#e1e6ef',acc:'#384a6e',name:'CIFAR-10 image classification',kind:'Deep learning · Group project',
- what:'Teaching a computer to recognise everyday objects (planes, cats, ships and more) in tiny 32×32 photos, and testing which network designs and training tricks work best.',
- pts:['Compared a simple neural network with a CNN under identical settings: the CNN was 20 points more accurate with 28× fewer parameters','Tested dropout and data augmentation over 12 runs; augmentation cut overfitting from a 13.7 to a 2.9 point gap','Ran 18 width and depth experiments, measuring compute cost alongside accuracy','Repeated each setup with 3 random seeds and used Welch t-tests to check results were real'],
- role:'Group project (Group 18) for the PUSL3123 module.',
- tags:['PyTorch','CNNs','torchvision','Statistics','Jupyter'],side:'acc',
- acc2:[['MLP','52.2',1.7],['CNN','71.9',0.06],['CNN + augmentation','76.6',0.06]],
- imgs:[['cifar-regularisation','Effect of dropout and augmentation',1300,473],['cifar-width-depth','Width and depth experiments',1300,945],['cifar-confusion','CNN confusion matrix',1000,871],['cifar-filters','Filters the CNN learnt',1300,682]]},
 {id:'volatility-forecasting',role:'Solo project. I did the analysis and modelling, and designed the interactive Streamlit dashboard UI.',icon:'chart',cat:'data',tint:'#e6e1f4',acc:'#5f4fa0',name:'Volatility forecasting',kind:'Data analysis and deep learning',
  what:'Stock markets have calm weeks and wild weeks. This project predicts how wild the next day will be, and compares a classic finance model (GARCH) with a neural network (LSTM).',
  pts:['Used 11 years of daily FTSE 100 and S&P 500 prices, tested properly on data the models had never seen','Showed the two models fail in different ways: GARCH overreacts to spikes, the LSTM smooths them out','First LSTM run seemed weak on the FTSE 100. I dug in, found it was undertrained, and retraining halved its error','Built a live Streamlit dashboard to explore the results'],
@@ -543,7 +529,7 @@ const P=[
  demo:['Watch the demo','https://youtu.be/NIcZ4aXeL9M'],
  tags:['C#','Windows Forms','Guna.UI2','SQLite','ADO.NET','.NET Framework','UI design'],side:'flow',flow:['Log in','Add income or expense','See your balance','Review history'],
  imgs:[['budgetbuddy-dashboard','Dashboard with income, expenses and balance',1200,709],['budgetbuddy-add','Adding a transaction',940,587],['budgetbuddy-history','Transaction history with search',943,594],['budgetbuddy-login','Login screen',1044,748]]}];
-const ORDER=['forms-to-powerbi-automation','volatility-forecasting','University-Knowledge-RAG','cointegration-pairs-backtest','Tiny-transformer-tinystories','PUSL3205_P1_Portfolio','PUSL3123_Group_18','OrderUp','PlayMentor-Group-75','Nexync','Amouratte','BudgetBuddy'];
+const ORDER=['forms-to-powerbi-automation','volatility-forecasting','University-Knowledge-RAG','cointegration-pairs-backtest','Tiny-transformer-tinystories','OrderUp','PlayMentor-Group-75','Nexync','Amouratte','BudgetBuddy'];
 P.sort((a,b)=>ORDER.indexOf(a.id)-ORDER.indexOf(b.id));
 const side=p=>{
  if(p.side==='bars'){const d=[['FTSE 100',.0347,.0154],['S&P 500',.0404,.0284]];
@@ -602,7 +588,7 @@ render('all');
 document.querySelectorAll('#work .chips button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#work .chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));render(b.dataset.f)}));
 
 const S={'Data':['Python','R','SQL','pandas','Statistical modelling','Time-series forecasting','Power BI','Backtesting'],
-'AI and ML':['PyTorch','Deep learning','CNNs','Transformers','LLMs','RAG','LangChain','Hugging Face'],
+'AI and ML':['PyTorch','Deep learning','Transformers','LLMs','RAG','LangChain','Hugging Face'],
 'Engineering':['Data pipelines','Power Automate','Snowflake','Microsoft Azure','SQL Server','MongoDB'],
 'Building':['React','TypeScript','Node.js','REST APIs','C#','Unity','Git'],
 'Design':['UI design','Figma','Graphic design']};
